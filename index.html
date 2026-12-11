@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>LSPD Bewerbung</title>
+  <meta name="description" content="Bewirb dich beim Los Santos Police Department.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#start" aria-label="LSPD Startseite">
+      <span class="badge"><span>LSPD</span></span>
+      <span><strong>LOS SANTOS</strong><small>POLICE DEPARTMENT</small></span>
+    </a>
+    <nav aria-label="Hauptnavigation">
+      <a href="#about">Über uns</a>
+      <a href="#requirements">Voraussetzungen</a>
+      <a href="#process">Bewerbungsprozess</a>
+      <button class="nav-status" type="button" data-open-status>Status prüfen</button>
+      <a class="nav-cta" href="#application">Bewerben</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="start">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Rekrutierung geöffnet</p>
+        <h1>Dein Dienst beginnt<br><em>hier.</em></h1>
+        <p class="hero-copy">Hilf uns, Los Santos sicherer zu machen. Werde Teil einer professionellen, disziplinierten und zusammenhaltenden Einsatzkraft.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#application">Bewerbung starten <span>→</span></a>
+          <button class="button ghost" type="button" data-open-status>Bestandsstatus prüfen</button>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="panel-line"></div>
+        <div class="hero-stat"><strong>24/7</strong><span>Einsatzbereitschaft</span></div>
+        <div class="hero-stat"><strong>5</strong><span>Abteilungen</span></div>
+        <div class="hero-stat"><strong>100%</strong><span>Teamorientiert</span></div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Eckdaten">
+      <span>INTEGRITÄT</span><i></i><span>DIENSTBEWUSSTSEIN</span><i></i><span>PROFESSIONALITÄT</span><i></i><span>TEAMGEIST</span>
+    </section>
+
+    <section class="section about" id="about">
+      <div>
+        <p class="section-label">01 / ÜBER UNS</p>
+        <h2>Mehr als ein Dienst.<br><em>Eine Mission.</em></h2>
+      </div>
+      <div class="about-copy">
+        <p>Das Los Santos Police Department schützt das Leben der Bürgerinnen und Bürger, schützt ihre Rechte und sorgt für Sicherheit in unserer Stadt.</p>
+        <p>Wir erwarten verantwortungsbewusstes Handeln, klare Kommunikation und den Mut, auch in schwierigen Situationen eine professionelle Haltung zu bewahren.</p>
+      </div>
+    </section>
+
+    <section class="section requirements" id="requirements">
+      <p class="section-label">02 / VORAUSSETZUNGEN</p>
+      <h2>Was du mitbringen solltest</h2>
+      <div class="requirement-grid">
+        <article><span>01</span><h3>Mindestalter</h3><p>Du bist mindestens 18 Jahre alt.</p></article>
+        <article><span>02</span><h3>Funkstärke</h3><p>Du verfügst über ein funktionierendes Mikrofon und eine klare Aussprache.</p></article>
+        <article><span>03</span><h3>Respektvoller Umgang</h3><p>Du behandelst Bürger und Kollegen stets professionell.</p></article>
+        <article><span>04</span><h3>Aktive Präsenz</h3><p>Du kannst regelmäßig Zeit für Dienst und Fortbildung einplanen.</p></article>
+      </div>
+    </section>
+
+    <section class="section process" id="process">
+      <p class="section-label">03 / BEWERBUNGSPROZESS</p>
+      <h2>Dein Weg zum LSPD</h2>
+      <div class="process-grid">
+        <article><b>01</b><div><h3>Bewerbung einreichen</h3><p>Fülle das Formular vollständig und wahrheitsgemäß aus.</p></div></article>
+        <article><b>02</b><div><h3>Prüfung</h3><p>Die Personalabteilung überprüft deine Angaben.</p></div></article>
+        <article><b>03</b><div><h3>Bewerbungsgespräch</h3><p>Bei Interesse wirst du zu einem Gespräch eingeladen.</p></div></article>
+        <article><b>04</b><div><h3>Ausbildung</h3><p>Nach der Zusage absolvierst du deine Polizeiausbildung.</p></div></article>
+      </div>
+    </section>
+
+    <section class="application" id="application">
+      <div class="application-head">
+        <div><p class="section-label">04 / BEWERBEN</p><h2>Initiative ergreifen.</h2></div>
+        <p><span class="live-dot"></span> Bewerbungssystem aktiv</p>
+      </div>
+      <form id="application-form">
+        <fieldset>
+          <legend>Persönliche Angaben</legend>
+          <div class="form-grid">
+            <label>Vor- und Nachname<input name="name" required autocomplete="name" placeholder="Max Mustermann"></label>
+            <label>Discord Name<input name="discord" required placeholder="max.mustermann"></label>
+            <label>Alter<input name="age" type="number" min="18" max="99" required placeholder="18"></label>
+            <label>WhatsApp / Rufnummer<input name="phone" autocomplete="tel" placeholder="+49 ..."></label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Deine Motivation</legend>
+          <label>Warum möchtest du beim LSPD dienen?<textarea name="motivation" required minlength="80" placeholder="Erzähle uns kurz von deiner Motivation..."></textarea></label>
+          <label>Was zeichnet dich als Kollegen aus?<textarea name="qualities" required minlength="40" placeholder="Beschreibe deine Stärken..."></textarea></label>
+        </fieldset>
+        <fieldset>
+          <legend>Verfügbarkeit & Erfahrung</legend>
+          <div class="form-grid">
+            <label>Wochenstunden<select name="availability" required><option value="">Bitte wählen</option><option>Unter 5 Stunden</option><option>5–10 Stunden</option><option>10–15 Stunden</option><option>Über 15 Stunden</option></select></label>
+            <label>Bisherige Erfahrung<select name="experience" required><option value="">Bitte wählen</option><option>Keine Erfahrung</option><option>Fraktionserfahrung</option><option>Administrative Erfahrung</option><option>Sicherheitsdienst / Polizei-RP</option></select></label>
+          </div>
+          <label class="check"><input name="rules" type="checkbox" required><span>Ich habe die Serverregeln gelesen und bestätige die wahrheitsgemäßen Angaben.</span></label>
+        </fieldset>
+        <button class="button primary submit" type="submit">Bewerbung absenden <span>→</span></button>
+      </form>
+    </section>
+
+    <section class="discord">
+      <div><p class="section-label">COMMUNITY</p><h2>Bleib in Verbindung.</h2></div>
+      <a class="button discord-button" href="#" id="discord-link">Discord beitreten <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span class="badge"><span>LSPD</span></span><span><strong>LOS SANTOS</strong><small>POLICE DEPARTMENT</small></span></div>
+    <p>© 2026 Los Santos Police Department</p>
+  </footer>
+
+  <dialog id="status-dialog">
+    <button class="dialog-close" type="button" aria-label="Schließen">×</button>
+    <p class="section-label">BEWERBUNGSPRÜFUNG</p>
+    <h2>Status prüfen</h2>
+    <p>Gib deine Bewerbungs-ID ein.</p>
+    <form id="status-form">
+      <input name="applicationId" required placeholder="LSPD-XXXXXX" autocomplete="off">
+      <button class="button primary" type="submit">Prüfen <span>→</span></button>
+    </form>
+    <div id="status-result" aria-live="polite"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
